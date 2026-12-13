@@ -67,5 +67,6 @@ outputs:
 markup:
   defaultMarkdownHandler: goldmark
   goldmark:
+    duplicateResourceFiles: true
     extensions:
       footnote: true
